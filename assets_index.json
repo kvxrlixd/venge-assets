@@ -6,7 +6,8 @@
     "preload": false,
     "file_path": "files/assets/29307612/1/Scar_Normal_OpenGL.jpg",
     "url": "https://venge.io/files/assets/29307612/1/Scar_Normal_OpenGL.jpg",
-    "size": 125395
+    "size": 125395,
+    "comment": "oh, preload is false from starting."
   },
   {
     "id": "29307613",
