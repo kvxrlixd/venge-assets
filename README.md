@@ -7,8 +7,9 @@ Archived asset repository for [venge.io](https://venge.io) modders.
 - **Original Config:** [`config.json`](./config.json)
 - **Asset Index Manifest:** [`assets_index.json`](./assets_index.json)
 
-## Directory Structure
-- `files/assets/<asset_id>/<version>/<filename>` - Mirrors PlayCanvas server layout directly.
-- `assets_index.json` - JSON mapping of Asset ID -> Name -> Type -> Path -> Live URL -> Size.
+## Directory Structure & How It's Used
 
+- `files/assets/<asset_id>/<version>/<filename>` - Mirrors the PlayCanvas server layout directly. Assets are fetched straight from these paths for live previews, texture/audio editing, and building Resource Swapper mod packages.
+- `assets_index.json` - JSON mapping of Asset ID -> Name -> Type -> Path -> Live URL -> Size, used to index and search assets quickly without parsing the full config.
+- `config.json` - Full PlayCanvas asset and material registry, used to resolve model-to-texture mappings, materials, and scene references.
 
